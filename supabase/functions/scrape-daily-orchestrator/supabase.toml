@@ -1,0 +1,6 @@
+[functions.scrape-daily-orchestrator]
+verify_jwt = false
+
+[functions.scrape-daily-orchestrator.schedule]
+cron = "45 5 * * *"
+payload = "{}"

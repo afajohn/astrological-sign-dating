@@ -1,0 +1,7 @@
+[functions.scrape-daily-cafe]
+verify_jwt = false
+
+[functions.scrape-daily-cafe.schedule]
+cron = "0 5 * * *"
+payload = "{}"
+

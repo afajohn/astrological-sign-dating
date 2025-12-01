@@ -1,0 +1,6 @@
+[functions.scrape-chinese-astrosage]
+verify_jwt = false
+
+[functions.scrape-chinese-astrosage.schedule]
+cron = "30 5 * * *"
+payload = "{}"
